@@ -1,0 +1,46 @@
+[
+  {
+    "id": "eval-grammar-meaning-01",
+    "category": "grammar_and_meaning",
+    "title": "Transformer Self-Attention",
+    "content": "<p>Self attenton weight query key value and divide by square root of dk to stabilize gradient flow.</p>",
+    "expected_note_type": "technical",
+    "required_terms": ["attention", "query", "key", "value", "d_k"],
+    "options": {"grammar": true, "structure": true, "concepts": true}
+  },
+  {
+    "id": "eval-retention-02",
+    "category": "original_retention",
+    "title": "Q3 Architecture Review",
+    "content": "<p>PostgreSQL 16 with pgvector handles 1536-dim embeddings. Target p95 latency is under 120ms. Owner: Maya.</p>",
+    "expected_note_type": "project",
+    "required_terms": ["PostgreSQL 16", "pgvector", "1536", "120ms", "Maya"],
+    "options": {"grammar": true, "structure": true, "extract_tasks_entities": true}
+  },
+  {
+    "id": "eval-personal-skip-03",
+    "category": "tool_execution_skip",
+    "title": "Evening Errands",
+    "content": "<p>Pick up groceries and call mom at 7pm.</p>",
+    "expected_note_type": "personal",
+    "required_terms": ["groceries", "7pm"],
+    "expect_web_search_skipped": true,
+    "options": {"grammar": true, "web_research": true, "concepts": true}
+  },
+  {
+    "id": "eval-retrieval-04",
+    "category": "retrieval_accuracy",
+    "corpus": [
+      {
+        "title": "Reinforcement Learning Policy Gradients",
+        "content": "<p>REINFORCE and PPO optimize expected return over trajectories using policy gradients.</p>"
+      },
+      {
+        "title": "Relational Database Normalization",
+        "content": "<p>Third normal form eliminates transitive functional dependencies across SQL tables.</p>"
+      }
+    ],
+    "query": "Which notes discuss policy gradients in reinforcement learning?",
+    "expected_top_title": "Reinforcement Learning Policy Gradients"
+  }
+]
