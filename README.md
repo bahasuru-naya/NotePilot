@@ -128,19 +128,25 @@ docker compose up --build
 
 ### 3. Local Development (Without Docker for App Servers)
 
-#### Start PostgreSQL + pgvector
-```bash
-docker compose up -d postgres
-```
-
-#### Backend Setup
+#### Option A: Docker-free with SQLite
+The default `.env` uses a local SQLite database, so no database server or Docker is required:
 ```bash
 cd backend
 python -m venv .venv
 # Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
-# macOS/Linux:
-# source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+The SQLite database is created automatically at `backend/notepilot.db`.
+
+#### Option B: Local PostgreSQL + pgvector
+```bash
+cd backend
+python -m venv .venv
+# Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 alembic upgrade head
 uvicorn app.main:app --reload --port 8000
@@ -190,3 +196,4 @@ python scripts/run_eval.py --providers groq openai
 - [x] **Phase 5:** Chunking, Embeddings & `pgvector` Hybrid Semantic Search.
 - [x] **Phase 6:** Knowledge Graph (React Flow), Tasks, Flashcards/Quizzes, Personal Knowledge Chat, Imports.
 - [x] **Phase 7:** Evaluation benchmark dataset, security hardening, and E2E Playwright suite.
+

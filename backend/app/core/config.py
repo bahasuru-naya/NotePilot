@@ -28,9 +28,7 @@ class Settings(BaseSettings):
 
     MASTER_ENCRYPTION_KEY: str = "dev-only-master-encryption-key-change-me"
 
-    DATABASE_URL: str = (
-        "postgresql+psycopg://notepilot:notepilot_dev_password@localhost:5432/notepilot"
-    )
+    DATABASE_URL: str = "sqlite:///./notepilot.db"
 
     DEFAULT_LLM_PROVIDER: str = "groq"
     DEFAULT_LLM_MODEL: str = "openai/gpt-oss-120b"
