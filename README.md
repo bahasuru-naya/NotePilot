@@ -187,14 +187,4 @@ python scripts/run_eval.py --providers groq openai
 
 ---
 
-## Implementation Status
-
-- [x] **Deliverable 1:** Complete architecture, Mermaid diagrams, ER schema, LangGraph workflow, provider & search designs, API spec, UI layout, security design, and phased plan (`docs/ARCHITECTURE.md`)
-- [x] **Phase 1: Foundation** — Monorepo, PostgreSQL + `pgvector` Docker & Alembic 20-table schema, JWT auth, Groq default registration bootstrap, Notes CRUD with immutable `original_content` & version history, 3-pane React/Tailwind/TipTap workspace, backend & frontend tests.
-- [x] **Phase 2:** LLM Provider Abstraction (`Groq`, `OpenAI`, `Anthropic`, `Gemini`, `Ollama`), encrypted credential endpoints, and Settings → AI Providers UI.
-- [x] **Phase 3:** LangGraph Note Enhancement Engine & Original vs. Enhanced comparison/HITL approval.
-- [x] **Phase 4:** Web Search Provider Abstraction & Settings → Web Search UI.
-- [x] **Phase 5:** Chunking, Embeddings & `pgvector` Hybrid Semantic Search.
-- [x] **Phase 6:** Knowledge Graph (React Flow), Tasks, Flashcards/Quizzes, Personal Knowledge Chat, Imports.
-- [x] **Phase 7:** Evaluation benchmark dataset, security hardening, and E2E Playwright suite.
 
