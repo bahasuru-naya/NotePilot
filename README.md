@@ -2,7 +2,8 @@
 
 NotePilot is an intelligent, production-oriented personal knowledge management system built with **React + TypeScript + Vite**, **FastAPI + SQLAlchemy 2.0 + LangGraph**, and **PostgreSQL + pgvector**.
 
-> **Current Progress:** First Deliverable + **Phases 1–7** (Complete NotePilot Platform: Foundation, LLM Provider Management, LangGraph Enhancement, Web Research, Knowledge Base & Hybrid Search, Knowledge Graph/Tasks/Flashcards/Chat/Imports, Evaluation & Security Suite) implemented and verified.
+<img width="1531" height="690" alt="image" src="https://github.com/user-attachments/assets/1dba75d3-bfe0-43cb-9ef5-9950422ff046" />
+
 
 ---
 
